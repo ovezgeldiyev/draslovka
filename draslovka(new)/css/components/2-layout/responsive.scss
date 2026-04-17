@@ -1,0 +1,188 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include uhero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .main {
+    padding-top: 83px;
+  }
+  @include uheader-xxxlg-xxxxlg;
+  @include unav-xxxlg-xxxxlg;
+  @include uhero-xxxlg-xxxxlg;
+  @include uvalues-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  @include uhero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .title-1 {
+    font-size: 40px;
+    line-height: 120%;
+  }
+  .title-2 {
+    font-size: 32px;
+    line-height: 120%;
+  }
+  .title-3 {
+    font-size: 25px;
+    line-height: 120%;
+    &.big {
+      font-size: 28px;
+    }
+    &.sm {
+      font-size: 24px;
+      line-height: 120%;
+    }
+  }
+  .search {
+    &Btn {
+      margin-left: 20px;
+    }
+  }
+  @include uhero-xlg-xxlg;
+  @include uteam-xlg-xxlg;
+  @include uprofile-xlg-xxlg;
+  @include uindustries-xlg-xxlg;
+  @include uexperience-xlg-xxlg;
+  @include uproducts-xlg-xxlg;
+  @include uarticle-xlg-xxlg;
+  @include uvalues-xlg-xxlg;
+  @include umap-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  .paragraph {
+    font-size: 14px;
+    line-height: 175%;
+    &.big {
+      font-size: 16px;
+      line-height: 175%;
+    }
+  }
+  .editor-block {
+    ul,
+    ol {
+      li {
+        font-size: 14px;
+        line-height: 175%;
+      }
+    }
+  }
+  .search {
+    &Btn {
+      margin: 0;
+    }
+  }
+  .main {
+    padding-top: 74px;
+  }
+  @include uheader-lg-xlg;
+  @include unav-lg-xlg;
+  @include uhero-lg-xlg;
+  @include uprofile-lg-xlg;
+  @include uexperience-lg-xlg;
+  @include uproducts-lg-xlg;
+  @include uvalues-lg-xlg;
+}
+// 930px
+@include md-lg {
+  .title-1 {
+    font-size: 35px;
+  }
+  .title-2 {
+    font-size: 28px;
+  }
+  .title-3 {
+    font-size: 22px;
+    &.sm {
+      font-size: 20px;
+    }
+  }
+  .editor-block {
+    h2,
+    h3,
+    h4,
+    h5 {
+      margin-bottom: 16px;
+    }
+    p {
+      margin-bottom: 20px;
+    }
+  }
+  @include uhero-md-lg;
+  @include uteam-md-lg;
+  @include uprofile-md-lg;
+  @include uindustries-md-lg;
+  @include ubanner-md-lg;
+  @include uexperience-md-lg;
+  @include uproducts-md-lg;
+  @include uarticle-md-lg;
+  @include umap-md-lg;
+}
+// 768px
+@include sm-md {
+  .title-3 {
+    &.big {
+      font-size: 24px;
+    }
+  }
+  .ubutton {
+    &.secondary {
+      font-size: 14px;
+      padding: 12px 30px;
+    }
+  }
+  @include uhero-sm-md;
+  @include uteam-sm-md;
+  @include uindustries-sm-md;
+  @include uexperience-sm-md;
+  @include uproducts-sm-md;
+  @include uarticle-sm-md;
+  @include uvalues-sm-md;
+  @include umap-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include uhero-sm-md-extra;
+  @include uindustries-sm-md-extra;
+  @include ubanner-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  .title-1 {
+    font-size: 30px;
+  }
+  .title-2 {
+    font-size: 24px;
+  }
+  .title-3 {
+    &.big {
+      font-size: 20px;
+    }
+  }
+  .paragraph {
+    &.big {
+      font-size: 14px;
+    }
+  }
+  @include uhero-xsm-sm;
+  @include uteam-xsm-sm;
+  @include uprofile-xsm-sm;
+  @include uexperience-xsm-sm;
+  @include uproducts-xsm-sm;
+  @include umap-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  @include uhero-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include uhero-xxxsm-xxsm;
+}
