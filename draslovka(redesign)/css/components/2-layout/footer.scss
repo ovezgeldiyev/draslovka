@@ -1,0 +1,230 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.footer {
+  margin: 0 16px 16px;
+  background: $black1;
+  border-radius: 24px;
+  color: $white;
+  position: relative;
+  z-index: 2;
+  &__inner {
+    &-row {
+      padding: 80px 0;
+      display: flex;
+      justify-content: space-between;
+    }
+    &-main {
+      max-width: 264px;
+      margin-right: 48px;
+      p {
+        color: $white4;
+      }
+    }
+    &-logo {
+      width: 235px;
+      display: flex;
+      margin-bottom: 32px;
+      img {
+        width: 100%;
+      }
+    }
+    &-links {
+      flex: 1;
+      max-width: 552px;
+      display: flex;
+      justify-content: space-between;
+    }
+    &-col {
+      display: flex;
+      flex-direction: column;
+      h6 {
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 145%;
+        margin-bottom: 16px;
+        color: $white4;
+      }
+      a {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 145%;
+        color: $white2;
+        margin-bottom: 8px;
+        &:last-child {
+          margin: 0;
+        }
+        &:hover {
+          opacity: 1;
+          color: $white;
+        }
+      }
+    }
+    &-copy {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 32px 0;
+      border-top: 1px solid rgba($color: #ffffff, $alpha: 0.1);
+      p {
+        color: $white4;
+      }
+    }
+    &-terms {
+      display: flex;
+      align-items: center;
+      a {
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 145%;
+        color: $white4;
+        &:hover {
+          opacity: 1;
+          color: $white;
+        }
+      }
+      span {
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 145%;
+        color: $white4;
+        margin: 0 16px;
+      }
+    }
+    &-social {
+      display: flex;
+      justify-content: flex-end;
+      min-width: 211px;
+      a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 40px;
+        height: 40px;
+        border: 1px solid #ffffff;
+        border-radius: 50%;
+        margin-right: 12px;
+        color: $white;
+        &:last-child {
+          margin: 0;
+        }
+        &:hover {
+          background: $white;
+          color: $black1;
+          opacity: 1;
+        }
+        svg {
+          width: 20px;
+          height: 20px;
+        }
+      }
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .footer {
+    &__inner {
+      &-row {
+        padding: 64px 0;
+      }
+      &-terms {
+        span {
+          margin: 0 8px;
+        }
+      }
+      &-social {
+        min-width: 160px;
+      }
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .footer {
+    &__inner {
+      &-row {
+        flex-direction: column;
+        padding: 48px 0;
+      }
+      &-main {
+        margin: 0 0 48px 0;
+      }
+      &-logo {
+        width: 188px;
+      }
+      &-links {
+        max-width: unset;
+      }
+      &-copy {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      &-terms {
+        margin: 24px 0;
+        flex-wrap: wrap;
+        order: -1;
+      }
+      &-social {
+        min-width: unset;
+        order: -2;
+      }
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .footer {
+    margin: 0 20px 20px;
+    .auto__container {
+      padding: 0 32px;
+    }
+    &__inner {
+      &-row {
+        padding: 40px 0 32px;
+      }
+      &-main {
+        width: 100%;
+        max-width: unset;
+        display: flex;
+        flex-direction: column;
+      }
+      &-links {
+        flex-direction: column;
+      }
+      &-col {
+        align-items: flex-start;
+        margin-bottom: 32px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+      &-terms {
+        margin: 20px -6px;
+        a {
+          margin: 4px 6px;
+        }
+        span {
+          display: none;
+        }
+      }
+      &-copy {
+        padding: 32px 0;
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .footer {
+    &__inner {
+      &-logo {
+        margin-bottom: 24px;
+      }
+      &-main {
+        p {
+          max-width: 218px;
+        }
+      }
+    }
+  }
+}

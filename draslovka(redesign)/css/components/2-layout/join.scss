@@ -1,0 +1,135 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.join {
+  margin: 0 16px -32px;
+  background: $primary;
+  border-radius: 24px 24px 0 0;
+  padding: 48px 0 80px;
+  color: $white;
+  &.bgpurple {
+    background: $purple;
+    .button {
+      &.secondary {
+        color: $purple;
+        &:hover {
+          color: $white;
+        }
+      }
+    }
+  }
+  &__inner {
+    &-title {
+      text-align: center;
+      max-width: 768px;
+      margin: 0 auto 32px;
+      p {
+        color: $white3;
+      }
+    }
+    &-foot {
+      text-align: center;
+      p {
+        color: rgba(255, 255, 255, 0.8);
+      }
+    }
+    &-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: -8px;
+      .button {
+        margin: 8px;
+      }
+    }
+    h2 {
+      margin-bottom: 24px;
+      color: $white;
+    }
+  }
+  &Form {
+    max-width: 768px;
+    margin: 0 auto 24px;
+    display: flex;
+    &__input {
+      flex: 1;
+      display: flex;
+      input {
+        width: 100%;
+        padding: 12px 20px;
+        background: rgba(255, 255, 255, 0.16);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 12px;
+        font-family: $mainFont;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 145%;
+        color: $white;
+        transition: 0.3s ease;
+        &:focus {
+          border-color: $white;
+        }
+        &::placeholder {
+          color: rgba(255, 255, 255, 0.6);
+        }
+      }
+    }
+    .button {
+      margin-left: 16px;
+      border-radius: 12px;
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .join {
+    margin: 0 20px -32px;
+    .auto__container {
+      padding: 0 32px;
+    }
+  }
+}
+// 650px
+@include sm-md-extra {
+  .join {
+    &Form {
+      .button {
+        padding: 11px 32px;
+      }
+    }
+    &__inner {
+      &-buttons {
+        flex-direction: column;
+        margin: 0;
+        .button {
+          margin: 0 0 16px 0;
+          padding: 11px 32px;
+          &:last-child {
+            margin: 0;
+          }
+        }
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .join {
+    padding: 48px 0 64px;
+    &__inner {
+      &-title {
+        margin-bottom: 48px;
+      }
+    }
+    &Form {
+      flex-direction: column;
+      margin-bottom: 16px;
+      &__input {
+        width: 100%;
+        margin-bottom: 16px;
+      }
+      .button {
+        margin: 0;
+      }
+    }
+  }
+}

@@ -1,0 +1,335 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  padding: 24px 0;
+  transition: 0.3s ease;
+  &.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    animation-name: sticky;
+    animation-duration: 0.4s;
+    padding: 16px 0;
+  }
+  &.blue {
+    .header {
+      &__inner {
+        &::before {
+          background: $primary;
+          backdrop-filter: blur(0);
+        }
+      }
+    }
+  }
+  &.dark {
+    .header {
+      &__inner {
+        &::before {
+          background: $black1;
+          backdrop-filter: blur(0);
+        }
+      }
+    }
+  }
+  &.light {
+    .header {
+      &__inner {
+        &::before {
+          border: 1px solid rgba(0, 0, 0, 0.1);
+          backdrop-filter: blur(0);
+          background: $white;
+        }
+        &-logo {
+          img {
+            &.light {
+              opacity: 0;
+            }
+            &.dark {
+              opacity: 1;
+            }
+          }
+        }
+      }
+    }
+    .nav {
+      &__inner {
+        &-links {
+          li {
+            & > a,
+            & > button {
+              color: $black3;
+              &:hover {
+                color: $black1;
+              }
+            }
+          }
+        }
+      }
+    }
+    .lang {
+      color: $black2;
+    }
+    .searchBtn {
+      color: $black2;
+      &:hover {
+        color: $primary;
+      }
+    }
+    .burger {
+      &::before {
+        background: $primary;
+      }
+      &::after {
+        background: $primary;
+      }
+      span {
+        background: $primary;
+      }
+    }
+    .button.solid {
+      border-color: $primary;
+      color: $primary;
+      &:hover {
+        background: $primary;
+        color: $white;
+      }
+    }
+  }
+  &.glass {
+    .header__inner {
+      &::before {
+        background:
+          linear-gradient(0deg, rgba(0, 75, 147, 0.1), rgba(0, 75, 147, 0.1)),
+          rgba(255, 255, 255, 0.6);
+        backdrop-filter: blur(10px);
+      }
+      &-logo {
+        img {
+          &:light {
+            opacity: 0;
+          }
+          &.dark {
+            opacity: 1;
+          }
+        }
+      }
+    }
+    .lang {
+      color: $black2;
+    }
+    .searchBtn {
+      color: $black2;
+      &:hover {
+        color: $primary;
+      }
+    }
+    .nav {
+      &__inner {
+        &-links {
+          li {
+            & > a,
+            & > button {
+              color: $black2;
+              &:hover {
+                color: $black1;
+              }
+            }
+          }
+        }
+      }
+    }
+    .burger {
+      &::before {
+        background: $primary;
+      }
+      &::after {
+        background: $primary;
+      }
+      span {
+        background: $primary;
+      }
+    }
+    .button.solid {
+      border-color: $primary;
+      color: $primary;
+      &:hover {
+        background: $primary;
+        color: $white;
+      }
+    }
+  }
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 8px 8px 8px 24px;
+    &::before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      content: "";
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      pointer-events: none;
+      transition: 0.3s ease;
+    }
+    &-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 141px;
+      position: relative;
+      z-index: 2;
+      img {
+        width: 100%;
+        &.dark {
+          position: absolute;
+          top: 0;
+          left: 0;
+          opacity: 0;
+          transition: 0.3s ease;
+        }
+        &.mob {
+          display: none;
+        }
+      }
+    }
+    &-action {
+      display: none;
+    }
+  }
+}
+// 1024px
+@include lg-xlg {
+  .header {
+    padding: 16px 0;
+    &.active {
+      .header {
+        &__inner {
+          &::before {
+            background: $black1;
+            backdrop-filter: blur(0);
+          }
+          &-logo {
+            img {
+              &.light {
+                opacity: 1;
+              }
+              &.dark {
+                opacity: 0;
+              }
+            }
+          }
+        }
+      }
+      .nav {
+        &__inner {
+          &-links {
+            li {
+              & > a,
+              & > button {
+                color: $white2;
+                &:hover {
+                  color: $white;
+                }
+              }
+            }
+          }
+          .button {
+            border-color: $white;
+            color: $white;
+            &:hover {
+              background: $white;
+              color: $black1;
+              border-color: $black1;
+            }
+          }
+        }
+      }
+      .lang {
+        color: $white;
+      }
+      .burger {
+        &::before {
+          background: $white;
+        }
+        &::after {
+          background: $white;
+        }
+        span {
+          background: $white;
+        }
+      }
+      .searchBtn {
+        opacity: 0;
+        visibility: hidden;
+      }
+    }
+    &.blue {
+      &.glass {
+        .header {
+          &__inner {
+            &::before {
+              background: rgba(191, 215, 246, 0.7);
+            }
+          }
+        }
+      }
+      .header {
+        &__inner {
+          &::before {
+            background: $black1;
+          }
+        }
+      }
+    }
+    &__inner {
+      padding: 16px 20px;
+      transition: 0.3s ease;
+      &::before {
+        border-radius: 12px;
+      }
+      &-logo {
+        position: relative;
+        z-index: 10;
+      }
+      &-action {
+        display: flex;
+        align-items: center;
+        position: relative;
+        z-index: 10;
+      }
+    }
+  }
+  .searchBtn {
+    margin: 0;
+  }
+}
+// 540px
+@include xsm-sm {
+  .header {
+    &__inner {
+      padding: 16px;
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}
